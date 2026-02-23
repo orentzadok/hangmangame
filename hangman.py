@@ -1,7 +1,7 @@
 #!/bin/python3
+
 import random
 from itertools import count
-
 
 def check_word(word):
     if word==word_to_guess:
